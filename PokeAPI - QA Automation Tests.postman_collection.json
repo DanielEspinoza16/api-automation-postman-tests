@@ -1,0 +1,19 @@
+{
+  "info": {
+    "_postman_id": "c1277124-5447-40c5-9de7-fc6641b7b951",
+    "name": "PokeAPI - QA Automation Tests",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "47504404",
+    "_collection_link": "https://go.postman.co/collection/47504404-c1277124-5447-40c5-9de7-fc6641b7b951?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "GET - Pokémon Details",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
