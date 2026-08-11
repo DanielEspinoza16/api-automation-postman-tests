@@ -9,9 +9,32 @@
   "item": [
     {
       "name": "GET - Pokémon Details",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status code is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});"
+            ]
+          }
+        }
+      ],
       "request": {
         "method": "GET",
-        "header": []
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/pokemon/pikachu",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "pokemon",
+            "pikachu"
+          ]
+        }
       },
       "response": []
     }
